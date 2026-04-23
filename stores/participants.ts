@@ -1,3 +1,4 @@
+import { sortNames } from "@/lib/collator";
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
@@ -21,7 +22,7 @@ export const useParticipantStore = create<ParticipantStore>()(
 				if (participants.includes(name)) return;
 
 				set((state) => ({
-					participants: [...state.participants, name],
+					participants: sortNames([...state.participants, name]),
 				}));
 			},
 			removeParticipant: (name) => {

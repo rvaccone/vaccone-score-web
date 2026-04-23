@@ -5,7 +5,10 @@ import {
 	CardHeader,
 	CardTitle,
 } from "@/components/shadcn/card";
-import { SourceCodeSquareIcon } from "@hugeicons/core-free-icons";
+import {
+	SourceCodeCircleIcon,
+	SourceCodeSquareIcon,
+} from "@hugeicons/core-free-icons";
 import { HugeiconsIcon } from "@hugeicons/react";
 import Link from "next/link";
 import AnalyticsSection from "./AnalyticsSection";
@@ -37,7 +40,7 @@ export default function Home() {
 								>
 									<Button variant="outline">
 										<HugeiconsIcon
-											icon={SourceCodeSquareIcon}
+											icon={SourceCodeCircleIcon}
 										/>
 										Website code
 									</Button>
