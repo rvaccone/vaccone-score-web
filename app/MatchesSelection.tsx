@@ -138,6 +138,26 @@ export default function MatchesSelection() {
 													"teamA",
 													next,
 												);
+												if (
+													next.length ===
+													participantsPerTeam
+												) {
+													const remaining =
+														participants.filter(
+															(p) =>
+																!next.includes(
+																	p,
+																),
+														);
+													if (
+														remaining.length ===
+														participantsPerTeam
+													)
+														form.setFieldValue(
+															"teamB",
+															remaining,
+														);
+												}
 											}}
 										/>
 
@@ -157,6 +177,26 @@ export default function MatchesSelection() {
 													"teamB",
 													next,
 												);
+												if (
+													next.length ===
+													participantsPerTeam
+												) {
+													const remaining =
+														participants.filter(
+															(p) =>
+																!next.includes(
+																	p,
+																),
+														);
+													if (
+														remaining.length ===
+														participantsPerTeam
+													)
+														form.setFieldValue(
+															"teamA",
+															remaining,
+														);
+												}
 											}}
 										/>
 									</div>
