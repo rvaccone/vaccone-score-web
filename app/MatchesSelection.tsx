@@ -23,6 +23,7 @@ import {
 	ItemDescription,
 	ItemTitle,
 } from "@/components/shadcn/item";
+import { sortNames } from "@/lib/collator";
 import { useConfigStore } from "@/stores/config";
 import { useMatchesStore } from "@/stores/matches";
 import { useParticipantStore } from "@/stores/participants";
@@ -36,13 +37,6 @@ import { useForm } from "@tanstack/react-form";
 import { Schema } from "effect";
 import { v4 as uuidv4 } from "uuid";
 import TeamPicker from "./TeamPicker";
-
-const collator = new Intl.Collator("en", {
-	sensitivity: "base",
-});
-
-const sortNames = (names: string[]) =>
-	[...names].sort((a, b) => collator.compare(a, b));
 
 const AddMatchFormSchema = Schema.standardSchemaV1(
 	Schema.Struct({
