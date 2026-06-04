@@ -11,7 +11,6 @@ export type AnalysisResults = {
 	participantOrder: string[];
 	ratings: Record<string, number>;
 	ranking: ParticipantRating[];
-	lambda: number;
 	matchCount: number;
 	rmse: number;
 	mae: number;
